@@ -1,1 +1,1 @@
-sdadadad
+[Home](https://github.com/dhayzon/SMF-hooksList/wiki)
